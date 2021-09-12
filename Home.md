@@ -3,4 +3,4 @@ Student class sites:
 Class participants
 
 * Rebecca insert emoji here
-Dayana 🌸 
+* Dayana 🌸 
