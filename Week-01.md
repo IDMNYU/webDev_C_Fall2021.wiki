@@ -2,7 +2,7 @@
 * Intro to Course + Participants
 * Intro to What is the Web
 * Intro to GitHub
-* [You can see the pdf syllabus here](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week01/DM-UY_2193_C_Fall2021_Leopold.pdf)
+* [You can see the pdf syllabus here](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week01/DM-UY_2193_C_Fall2021_Leopold.pdf) + [the lecture notes here](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week01/week01.pdf)
 
 ##### Assignment for Monday:
 1. Sign up for Github. Make sure to verify your account. Once verified - email me yr username. 
