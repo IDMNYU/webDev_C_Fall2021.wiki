@@ -6,3 +6,4 @@ Class participants
 * Dayana 🌸 
 * Stephen ⛷
 * Sui Li 🦙
+* Joe Schoen 🙂
