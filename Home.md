@@ -4,3 +4,4 @@ Class participants
 
 * Rebecca insert emoji here
 * Dayana 🌸 
+* Stephen ⛷
