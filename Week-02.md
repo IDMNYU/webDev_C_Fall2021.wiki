@@ -2,6 +2,7 @@
 * Review Github
 * Why Unix Bash? - control!, git, local http server (plus: THE FUTURE)
   * Unix Exercise - Cleaning the Fridge
+* [Unix commands](https://github.com/IDMNYU/webDev_C_Fall2021/tree/main/week02#unix-commands)
 
 
 ###### Assignment for Wednesday
