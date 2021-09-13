@@ -10,3 +10,4 @@ Class participants
 * Elizabeth Mendoza 🐳 
 * Winsey Wu 🧬
 * Roger Argueta 🤗
+* Natalie Ching 🥳
