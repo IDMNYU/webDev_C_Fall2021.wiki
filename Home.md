@@ -15,3 +15,4 @@ Class participants
 * Xinran Shen 😉
 * Enoch Jo 🎶 
 * Johnlouis Dahhan 👨🏽‍💻
+* Coulson Liang 😅
