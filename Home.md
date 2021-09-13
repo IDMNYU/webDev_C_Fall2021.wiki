@@ -12,3 +12,4 @@ Class participants
 * Roger Argueta 🤗
 * Natalie Ching 🥳
 * Joy Zhu ✨
+* Xinran Shen 😉
