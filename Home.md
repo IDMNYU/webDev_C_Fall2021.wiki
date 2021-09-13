@@ -7,3 +7,4 @@ Class participants
 * Stephen ⛷
 * Sui Li 🦙
 * Joe Schoen 🙂
+* Elizabeth Mendoza 🐳 
