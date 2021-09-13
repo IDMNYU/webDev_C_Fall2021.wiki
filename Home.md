@@ -9,3 +9,4 @@ Class participants
 * Joe Schoen 🙂
 * Elizabeth Mendoza 🐳 
 * Winsey Wu 🧬
+* Roger Argueta 🤗
