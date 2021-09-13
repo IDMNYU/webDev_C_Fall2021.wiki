@@ -13,3 +13,4 @@ Class participants
 * Natalie Ching 🥳
 * Joy Zhu ✨
 * Xinran Shen 😉
+* Enoch Jo 🎶 
