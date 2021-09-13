@@ -8,3 +8,4 @@ Class participants
 * Sui Li 🦙
 * Joe Schoen 🙂
 * Elizabeth Mendoza 🐳 
+* Winsey Wu 🧬
