@@ -2,7 +2,7 @@
 * Review Github
 * Why Unix Bash? - control!, git, local http server (plus: THE FUTURE)
   * Unix Exercise - Cleaning the Fridge
-* Intro to HTML
+
 
 ###### Assignment for Wednesday
 Finish cleaning the fridge exercise
