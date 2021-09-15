@@ -17,3 +17,4 @@ Class participants
 * Johnlouis Dahhan 👨🏽‍💻
 * Coulson Liang 😅
 * Anna Vandehey 🦦
+* Madison Shimbo 🥸
