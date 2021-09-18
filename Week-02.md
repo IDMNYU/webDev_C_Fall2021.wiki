@@ -28,6 +28,7 @@ Finish cleaning the fridge exercise
 ##### Student work:
 * rebecca- [my homework](https://twitter.com/rebeccaleopold/status/1356714906289111046/photo/1)
 * [Johnlouis](https://imgur.com/a/BO8KJxJ)
+* Dayana Alejandro - [homework](https://drive.google.com/drive/u/1/folders/1A583VljKbzEX7YMlF5JywY--vr0yckJd)
 
 
 
