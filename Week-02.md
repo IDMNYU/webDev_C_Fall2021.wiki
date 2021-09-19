@@ -31,5 +31,6 @@ Finish cleaning the fridge exercise
 * Dayana Alejandro - [homework](https://drive.google.com/drive/u/1/folders/1A583VljKbzEX7YMlF5JywY--vr0yckJd)
 * [Xinran Shen](https://drive.google.com/drive/folders/1JrydhbRrUSiiWGKdmUsPskXVlKnkOGIn)
 * Joy Zhu - [homework](https://drive.google.com/drive/folders/1pWD4MeRCoOuc2iOXjulOxR-9UorPDU_j?usp=sharing)
+* Joe Schoen - [homework](https://drive.google.com/drive/folders/1G_Qrt5hTqdofvai-9vB6Hz_2YSvP5SDs?usp=sharing)
 
 
