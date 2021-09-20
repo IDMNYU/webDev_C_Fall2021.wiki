@@ -16,5 +16,6 @@ Class participants
 * Enoch Jo 🎶 
 * Johnlouis Dahhan 👨🏽‍💻
 * Coulson Liang 😅
+* Rachel Josepho 👽
 * Anna Vandehey 🦦
 * Madison Shimbo 🥸
