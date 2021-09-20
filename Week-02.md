@@ -35,4 +35,5 @@ Finish cleaning the fridge exercise
 * Roger Argueta - [HW](https://drive.google.com/drive/folders/11i_6ATyfmQj2gmHbDJEsHZzQRu4ool-v?usp=sharing)
 * Natalie Ching - [Homework](https://drive.google.com/drive/folders/12ctDfTbwdkq1iNwLmaWwpY4daEXVTFfh?usp=sharing)
 * Elizabeth Mendoza - [Homework](https://drive.google.com/drive/folders/16WIJQoTeLFmUH4x0LSxNkt0YjyFj2apr?usp=sharing)
+* Madison Shimbo - [Homework](https://drive.google.com/drive/folders/1Tz49O4iwLRIZlPS2sFvKlspXi4s35H8X?usp=sharing)
 
