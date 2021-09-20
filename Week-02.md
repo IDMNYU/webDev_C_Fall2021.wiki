@@ -38,4 +38,4 @@ Finish cleaning the fridge exercise
 * Madison Shimbo - [Homework](https://drive.google.com/drive/folders/1Tz49O4iwLRIZlPS2sFvKlspXi4s35H8X?usp=sharing)
 * Anna Vandehey - [Homework](https://drive.google.com/drive/folders/1rlW7IlXL6OlrzjYeTn7cDtH3zVnRlKXo?usp=sharing)
 * Coulson Liang - [Homework](https://drive.google.com/drive/folders/12Z9RyrFtPSOCXGqE-UljVtO-V81fr8_C?usp=sharing)
-
+* Winsey Wu - [Homework](https://drive.google.com/drive/u/0/folders/1kGwiHB6tHbYBkaEU0z5uupOCvsfDO-mt)
