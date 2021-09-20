@@ -4,7 +4,9 @@
 * Setting up class site with Github Pages
 
 ###### Homework for Wednesday
-1. "Reading": John Berger -  Ways Of Seeing episodes 1, 2, 3, 4 (approx 1 hour 45 minutes), 1972. Take notes. Be prepared to talk about the text in class and to prepare a website response for Monday. There is also a book version you can read [here](http://waysofseeingwaysofseeing.com/ways-of-seeing-john-berger-13.8.pdf). 
+0. Finish setting up your Github pages repo. Create a page to house your assignments for the rest of the semester. Copy and paste Assignment 01 to your page. Add the link to your class site on the [home page](https://github.com/IDMNYU/webDev_B_Fall2021/wiki) of the wiki by your name. 
+1. Join our Discord Server - [https://discord.gg/KXj6rnCu](https://discord.gg/KXj6rnCu)
+2. "Reading": John Berger -  Ways Of Seeing episodes 1, 2, 3, 4 (approx 1 hour 45 minutes), 1972. Take notes. Be prepared to talk about the text in class and to prepare a website response for Monday. There is also a book version you can read [here](http://waysofseeingwaysofseeing.com/ways-of-seeing-john-berger-13.8.pdf). 
   * episode 1: https://www.youtube.com/watch?v=0pDE4VX_9Kk
   * episode 2: https://www.youtube.com/watch?v=m1GI8mNU5Sg 
   * episode 3: https://www.youtube.com/watch?v=Z7wi8jd7aC4
