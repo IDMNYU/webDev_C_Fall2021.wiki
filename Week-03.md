@@ -1,3 +1,20 @@
 ##### Class 04 - Monday September 20
+* Discuss readings + response site
+* Setting up Git 
+* Setting up class site with Github Pages
 
+###### Homework for Wednesday
+1. "Reading": John Berger -  Ways Of Seeing episodes 1, 2, 3, 4 (approx 1 hour 45 minutes), 1972. Take notes. Be prepared to talk about the text in class and to prepare a website response for Monday. There is also a book version you can read [here](http://waysofseeingwaysofseeing.com/ways-of-seeing-john-berger-13.8.pdf). 
+  * episode 1: https://www.youtube.com/watch?v=0pDE4VX_9Kk
+  * episode 2: https://www.youtube.com/watch?v=m1GI8mNU5Sg 
+  * episode 3: https://www.youtube.com/watch?v=Z7wi8jd7aC4
+  * episode 4: https://www.youtube.com/watch?v=5jTUebm73IY
 ##### Class 05 - Wednesday September 22
+* TBD (we'll see how our Git workshop goes)
+
+###### Homework for Monday:
+Craft a response to the Berger “text.” This shouldn’t be a “written” response. With the bit of HTML you now know - using image, text (or sound or video) and hyperlinks to create a “poster” for your interpretation of Ways of Seeing. If you’ve done any web programming before including CSS - show us what you know. And most importantly: be creative!
+
+###### Ways of Seeing Optional Further Reading
+* [Ways of Seeing - John Berger, 1972](http://waysofseeingwaysofseeing.com/ways-of-seeing-john-berger-5.7.pdf) - book version of BBC show
+* [The Work of Art in the Age of Mechanical Reproduction - Walter Benjamin, 1935](https://web.mit.edu/allanmc/www/benjamin.pdf)
