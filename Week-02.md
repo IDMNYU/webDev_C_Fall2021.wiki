@@ -32,5 +32,6 @@ Finish cleaning the fridge exercise
 * [Xinran Shen](https://drive.google.com/drive/folders/1JrydhbRrUSiiWGKdmUsPskXVlKnkOGIn)
 * Joy Zhu - [homework](https://drive.google.com/drive/folders/1pWD4MeRCoOuc2iOXjulOxR-9UorPDU_j?usp=sharing)
 * Joe Schoen - [homework](https://drive.google.com/drive/folders/1G_Qrt5hTqdofvai-9vB6Hz_2YSvP5SDs?usp=sharing)
+* Roger Argueta - [HW](https://drive.google.com/drive/folders/11i_6ATyfmQj2gmHbDJEsHZzQRu4ool-v?usp=sharing)
 
 
