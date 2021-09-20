@@ -39,4 +39,4 @@ Finish cleaning the fridge exercise
 * Anna Vandehey - [Homework](https://drive.google.com/drive/folders/1rlW7IlXL6OlrzjYeTn7cDtH3zVnRlKXo?usp=sharing)
 * Coulson Liang - [Homework](https://drive.google.com/drive/folders/12Z9RyrFtPSOCXGqE-UljVtO-V81fr8_C?usp=sharing)
 * Winsey Wu - [Homework](https://drive.google.com/drive/u/0/folders/1kGwiHB6tHbYBkaEU0z5uupOCvsfDO-mt)
-* Stephen Shadrach [my Homework](https://drive.google.com/file/d/19rbXyMqA3CnVjcx6nXVnNozoRSGkDDxi/view?usp=sharing)
+* Stephen Shadrach [my Homework](https://drive.google.com/drive/folders/1THq3BF4Po7yqd3CUS7vjhfs4VJtjHQMr?usp=sharing)
