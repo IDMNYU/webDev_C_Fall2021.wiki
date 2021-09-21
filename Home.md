@@ -3,7 +3,7 @@ Student class sites:
 Class participants
 
 * Rebecca insert emoji here
-* Dayana 🌸 
+* Dayana 🌸 - [page](https://dayana20.github.io/)
 * Stephen ⛷
 * Sui Li 🦙
 * Joe Schoen 🙂
