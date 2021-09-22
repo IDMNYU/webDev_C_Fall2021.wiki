@@ -1,7 +1,6 @@
 ##### Class 04 - Monday September 20
 * Discuss readings + response site
-* Setting up Git 
-* Setting up class site with Github Pages
+* Setting up Git + Github Pages
 
 ###### Homework for Wednesday
 0. Finish setting up your Github pages repo. Create a page to house your assignments for the rest of the semester. Copy and paste Assignment 01 to your page. Add the link to your class site on the [home page](https://github.com/IDMNYU/webDev_C_Fall2021/wiki) of the wiki by your name. 
