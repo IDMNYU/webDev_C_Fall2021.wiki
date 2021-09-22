@@ -19,3 +19,4 @@ Class participants
 * Rachel Josepho 👽
 * Anna Vandehey 🦦
 * Madison Shimbo 🥸
+* Nick Kim 📱 - [page](https://njk326.github.io/webdev/)
