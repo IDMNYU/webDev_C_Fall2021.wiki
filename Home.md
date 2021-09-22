@@ -11,7 +11,7 @@ Class participants
 * Winsey Wu 🧬
 * Roger Argueta 🤗 [Welcome](https://roga569.github.io/) 
 * Natalie Ching 🥳
-* Joy Zhu ✨ - [Homepage](https://joy.github.io/)
+* Joy Zhu ✨ - [Homepage](https://joyzhu219.github.io/joy.github.io/)
 * Xinran Shen 😉 - [page](https://xinranshen.github.io/xinran.github.io/)
 * Enoch Jo 🎶 
 * Johnlouis Dahhan 👨🏽‍💻 [page](https://jdahhan.github.io)
