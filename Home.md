@@ -15,7 +15,7 @@ Class participants
 * Xinran Shen 😉 - [page](https://xinranshen.github.io/xinran.github.io/)
 * Enoch Jo 🎶 
 * Johnlouis Dahhan 👨🏽‍💻
-* Coulson Liang 😅 - [Homepage](https://yizhuo-liang.github.io/)
+* Coulson Liang 😅  - [Homepage](https://yizhuo-liang.github.io/)
 * Rachel Josepho 👽
 * Anna Vandehey 🦦
 * Madison Shimbo 🥸
