@@ -8,7 +8,7 @@ Class participants
 * Sui Li 🦙
 * Joe Schoen 🙂
 * Elizabeth Mendoza 🐳 
-* Winsey Wu 🧬
+* Winsey Wu 🧬 - [page](https://winseywu.github.io/)
 * Roger Argueta 🤗 [Welcome](https://roga569.github.io/) 
 * Natalie Ching 🥳
 * Joy Zhu ✨ - [Homepage](https://joyzhu219.github.io/joy.github.io/)
