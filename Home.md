@@ -9,7 +9,7 @@ Class participants
 * Joe Schoen 🙂
 * Elizabeth Mendoza 🐳 
 * Winsey Wu 🧬
-* Roger Argueta 🤗
+* Roger Argueta 🤗 [Welcome](https://roga569.github.io/index.html) 
 * Natalie Ching 🥳
 * Joy Zhu ✨
 * Xinran Shen 😉 - [page](https://xinranshen.github.io/xinran.github.io/)
