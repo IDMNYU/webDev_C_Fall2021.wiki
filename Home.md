@@ -12,7 +12,7 @@ Class participants
 * Roger Argueta 🤗 [Welcome](https://roga569.github.io/) 
 * Natalie Ching 🥳
 * Joy Zhu ✨ - [Homepage](https://joyzhu219.github.io/joy.github.io/)
-* Xinran Shen 😉 - [page](https://xinran.github.io-main)
+* Xinran Shen 😉 - [page](https://xinran.github.io)
 * Enoch Jo 🎶 
 * Johnlouis Dahhan 👨🏽‍💻 [page](https://jdahhan.github.io)
 * Coulson Liang 😅  - [Homepage](https://yizhuo-liang.github.io/)
