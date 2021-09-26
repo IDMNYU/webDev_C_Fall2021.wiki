@@ -23,3 +23,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 ###### Ways of Seeing Optional Further Reading
 * [Ways of Seeing - John Berger, 1972](http://waysofseeingwaysofseeing.com/ways-of-seeing-john-berger-5.7.pdf) - book version of BBC show
 * [The Work of Art in the Age of Mechanical Reproduction - Walter Benjamin, 1935](https://web.mit.edu/allanmc/www/benjamin.pdf)
+
+
+###### Student work:
+Joe Schoen - [Homework](https://drive.google.com/drive/folders/1_zXqSOyc5Yx0YZ6rWJ1aEEHRGWFrgtqr?usp=sharing)
