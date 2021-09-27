@@ -14,6 +14,8 @@
 * Copy your revised code and push it to your class site with under "Assignment 03" post a link below link forthcomming
 
 ##### Class 07 - Wednesday September 29
+##### Class 07 - Wednesday September 29
 * Discuss hw
-* More CSS
 * Intro to net.art
+* Review hyperlinking
+* More CSS
