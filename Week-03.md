@@ -33,4 +33,5 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Roger Argueta - ["Poster"](https://roga569.github.io/week3/index.html)
 * [Johnlouis Dahhan](https://jdahhan.github.io/week3)
 * Madison Shimbo - [Homework](https://codenamemadison.github.io/hw02/index.html)
-* Xinran Shen - [homework](https://xinranshen.github.io/xinran.github.io/index.html)
+* Xinran Shen - [homework](https://xinranshen.github.io/xinran.github.io/index.html)\
+* Winsey Wu - [HW](https://winseywu.github.io/week3/hw2.html)
