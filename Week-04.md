@@ -2,7 +2,9 @@
 * Discuss Ways of Seeing + first published websites!
 * Review hyperlinking
 * HTML Box Model
-* Intro to CSS
+* Intro to CSS\
+###### NEw Discord link
+* https://discord.gg/SHS6Wpws
 
 ###### Assignment for Wednesday
 * Read - (skim really) - [MDN intro to CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
