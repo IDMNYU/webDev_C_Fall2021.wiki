@@ -28,3 +28,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 ###### Student work:
 * Joe Schoen - [Homework](https://drive.google.com/drive/folders/1_zXqSOyc5Yx0YZ6rWJ1aEEHRGWFrgtqr?usp=sharing)
 * Rachel Josepho - [Homework](https://drive.google.com/drive/folders/1-t1i0_nJGHMI9Ewrh1SqXy_10fX0Bgyv?usp=sharing)
+* Natalie Ching - [Homework](https://drive.google.com/drive/folders/1jXRA3zBq9rV0kjvTMDKOU_6i_6MP-Nrj?usp=sharing)
