@@ -35,3 +35,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Madison Shimbo - [Homework](https://codenamemadison.github.io/hw02/index.html)
 * Xinran Shen - [homework](https://xinranshen.github.io/xinran.github.io/index.html)\
 * Winsey Wu - [HW](https://winseywu.github.io/week3/hw2.html)
+* Dayana Alejandro - [Homework](https://dayana20.github.io/assignment2.html)
