@@ -1,1 +1,19 @@
-...
+##### Class 06 - Monday September 27
+* Discuss Ways of Seeing + first published websites!
+* Review hyperlinking
+* HTML Box Model
+* Intro to CSS
+
+###### Assignment for Wednesday
+* Read - (skim really) - [MDN intro to CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+* Read + interact w/ - [MDN the CSS box model](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/The_box_model)
+* Choose one of your current web pages (assignment 1, your class site or assignment 2) to apply box model properties. You must include and be ready to explain the following in your own sites on Wednesday:
+  * [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border)
+  * [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding)
+  * [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)
+* Copy your revised code and push it to your class site with under "Assignment 03" post a link below link forthcomming
+
+##### Class 07 - Wednesday September 29
+* Discuss hw
+* More CSS
+* Intro to net.art
