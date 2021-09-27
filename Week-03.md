@@ -28,11 +28,11 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 ###### Student work:
 * Joe Schoen - [Homework](https://drive.google.com/drive/folders/1_zXqSOyc5Yx0YZ6rWJ1aEEHRGWFrgtqr?usp=sharing)
 * Rachel Josepho - [Homework](https://drive.google.com/drive/folders/1-t1i0_nJGHMI9Ewrh1SqXy_10fX0Bgyv?usp=sharing)
-* Natalie Ching - [Homework](https://drive.google.com/drive/folders/1jXRA3zBq9rV0kjvTMDKOU_6i_6MP-Nrj?usp=sharing)
+* Natalie Ching - [Homework](https://nataliekching.github.io/assignment2.html)
 * Elizabeth Mendoza- https://elizabeth-12324.github.io/hw2.html
 * Roger Argueta - ["Poster"](https://roga569.github.io/week3/index.html)
 * [Johnlouis Dahhan](https://jdahhan.github.io/week3)
 * Madison Shimbo - [Homework](https://codenamemadison.github.io/hw02/index.html)
-* Xinran Shen - [homework](https://xinranshen.github.io/xinran.github.io/week3.html)
+* Xinran Shen - [homework](https://xinranshen.github.io/xinran.github.io/index.html)\
 * Winsey Wu - [HW](https://winseywu.github.io/week3/hw2.html)
 * Dayana Alejandro - [Homework](https://dayana20.github.io/assignment2.html)
