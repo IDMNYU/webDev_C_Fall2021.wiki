@@ -10,7 +10,7 @@ Class participants
 * Elizabeth Mendoza 🐳 
 * Winsey Wu 🧬 - [page](https://winseywu.github.io/)
 * Roger Argueta 🤗 [Welcome](https://roga569.github.io/) 
-* Natalie Ching 🥳
+* Natalie Ching 🥳 - [Homepage](https://nataliekching.github.io/)
 * Joy Zhu ✨ - [Homepage](https://joyzhu219.github.io/joy.github.io/)
 * Xinran Shen 😉 - [page](https://xinranshen.github.io/xinran.github.io/)
 * Enoch Jo 🎶 
