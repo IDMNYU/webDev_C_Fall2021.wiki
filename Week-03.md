@@ -26,6 +26,5 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 
 
 ###### Student work:
-Joe Schoen - [Homework](https://drive.google.com/drive/folders/1_zXqSOyc5Yx0YZ6rWJ1aEEHRGWFrgtqr?usp=sharing)
-
-Rachel Josepho - [Homework](https://drive.google.com/drive/folders/1-t1i0_nJGHMI9Ewrh1SqXy_10fX0Bgyv?usp=sharing)
+* Joe Schoen - [Homework](https://drive.google.com/drive/folders/1_zXqSOyc5Yx0YZ6rWJ1aEEHRGWFrgtqr?usp=sharing)
+* Rachel Josepho - [Homework](https://drive.google.com/drive/folders/1-t1i0_nJGHMI9Ewrh1SqXy_10fX0Bgyv?usp=sharing)
