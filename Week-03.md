@@ -30,3 +30,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Rachel Josepho - [Homework](https://drive.google.com/drive/folders/1-t1i0_nJGHMI9Ewrh1SqXy_10fX0Bgyv?usp=sharing)
 * Natalie Ching - [Homework](https://drive.google.com/drive/folders/1jXRA3zBq9rV0kjvTMDKOU_6i_6MP-Nrj?usp=sharing)
 * Elizabeth Mendoza- https://elizabeth-12324.github.io/hw2.html
+* Roger Argueta - ["Poster"](https://roga569.github.io/week3/index.html)
