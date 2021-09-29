@@ -15,6 +15,8 @@
   * [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)
 * Copy your revised code and push it to your class site with under "Assignment 03" post a link below link forthcomming
 
+* Joe Schoen [Homework] (https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
+
 ##### Class 07 - Wednesday September 29
 * Discuss hw
 * Intro to net.art
