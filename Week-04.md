@@ -16,6 +16,7 @@
 * Copy your revised code and push it to your class site with under "Assignment 03" post a link below link forthcomming
 
 * Joe Schoen [Homework] (https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
+*Elizabeth Mendoza https://elizabeth-12324.github.io/hw2.html
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
