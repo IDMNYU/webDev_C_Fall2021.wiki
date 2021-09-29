@@ -25,6 +25,7 @@
   * Coulson Liang - [Homework](https://yizhuo-liang.github.io/)
   * Xinran Shen - [Homework](https://xinranshen.github.io/xinran.github.io/week3.html)
   * [Johnlouis Dahhan](https://jdahhan.github.io/week3)
+  * Joy Zhu - [Homework](https://joyzhu219.github.io/joy.github.io/assignment03/index.html)
 
 
 ##### Class 07 - Wednesday September 29
