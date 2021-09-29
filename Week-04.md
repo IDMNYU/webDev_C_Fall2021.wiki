@@ -13,17 +13,16 @@
   * [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border)
   * [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding)
   * [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)
-* Copy your revised code and push it to your class site with under "Assignment 03" post a link below link forthcomming
+* Copy your revised code and push it to your class site with under "Assignment 03" post a link below
 
-* Joe Schoen [Homework] (https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
-* Elizabeth Mendoza https://elizabeth-12324.github.io/hw2.html
-* Stephen Shadrach [homework](https://stephencinema.github.io/assignments/assignment003/assignment003.html)
-* [Roger Argueta](https://roga569.github.io/)
-* Madison Shimbo - [Homework](https://codenamemadison.github.io/hw03/index.html)
-* Dayana Alejandro - [Homework](https://dayana20.github.io/)
+  * Joe Schoen [Homework] (https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
+  * Elizabeth Mendoza https://elizabeth-12324.github.io/hw2.html
+  * Stephen Shadrach [homework](https://stephencinema.github.io/assignments/assignment003/assignment003.html)
+  * [Roger Argueta](https://roga569.github.io/)
+  * Madison Shimbo - [Homework](https://codenamemadison.github.io/hw03/index.html)
+  * Dayana Alejandro - [Homework](https://dayana20.github.io/)
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
-* Intro to net.art
-* Review hyperlinking
 * More CSS
+  * In class exercise: portraits
