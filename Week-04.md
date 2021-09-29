@@ -33,3 +33,6 @@
 * Discuss hw
 * More CSS
   * In class exercise: portraits
+
+###### Assignment for Monday
+Finish your classmate portrait post a link below
