@@ -26,6 +26,7 @@
   * Xinran Shen - [Homework](https://xinranshen.github.io/xinran.github.io/week3.html)
   * [Johnlouis Dahhan](https://jdahhan.github.io/week3)
   * Joy Zhu - [Homework](https://joyzhu219.github.io/joy.github.io/assignment03/index.html)
+  * Rachel - [homework](https://drive.google.com/file/d/1z_n1gGFVV7ecE1HQ23bmUgFevzBVs_6Z/view?usp=sharing)
 
 
 ##### Class 07 - Wednesday September 29
