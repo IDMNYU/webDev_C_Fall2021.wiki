@@ -23,6 +23,7 @@
   * Dayana Alejandro - [Homework](https://dayana20.github.io/)
   * Winsey Wu - [Homework](https://winseywu.github.io/week4/hw3)
   * Coulson Liang - [Homework](https://yizhuo-liang.github.io/)
+  * Xinran Shen - [Homework](https://xinranshen.github.io/xinran.github.io/week3.html)
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
