@@ -21,6 +21,7 @@
   * [Roger Argueta](https://roga569.github.io/)
   * Madison Shimbo - [Homework](https://codenamemadison.github.io/hw03/index.html)
   * Dayana Alejandro - [Homework](https://dayana20.github.io/)
+  * Winsey Wu - [Homework](https://winseywu.github.io/week4/hw3)
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
