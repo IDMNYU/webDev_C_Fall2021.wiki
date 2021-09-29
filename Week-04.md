@@ -19,6 +19,7 @@
 * Elizabeth Mendoza https://elizabeth-12324.github.io/hw2.html
 * Stephen Shadrach [homework](https://stephencinema.github.io/assignments/assignment003/assignment003.html)
 * [Roger Argueta](https://roga569.github.io/)
+* Madison Shimbo - [Homework](https://codenamemadison.github.io/hw03/index.html)
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
