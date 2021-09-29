@@ -20,7 +20,7 @@
 * Stephen Shadrach [homework](https://stephencinema.github.io/assignments/assignment003/assignment003.html)
 * [Roger Argueta](https://roga569.github.io/)
 * Madison Shimbo - [Homework](https://codenamemadison.github.io/hw03/index.html)
-* Dayana Alejandro - [Homework](https://dayana20.github.io/assignment2.html)
+* Dayana Alejandro - [Homework](https://dayana20.github.io/)
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
