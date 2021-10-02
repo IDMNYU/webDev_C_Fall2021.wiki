@@ -39,12 +39,4 @@ Finish your classmate portrait post a link below
 
 
 
-
-
-
-
-
-
-
-<br>
-   * Xinran Shen - [Homework](https://xinranshen.github.io/xinran.github.io/week4.html)
+  * Xinran Shen - [Homework](https://xinranshen.github.io/xinran.github.io/week4.html)
