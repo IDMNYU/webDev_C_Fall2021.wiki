@@ -36,3 +36,15 @@
 
 ###### Assignment for Monday
 Finish your classmate portrait post a link below
+
+
+
+
+
+
+
+
+
+
+
+  * Xinran Shen - [Homework](https://xinranshen.github.io/xinran.github.io/week4.html)
