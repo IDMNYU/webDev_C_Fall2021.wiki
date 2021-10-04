@@ -21,7 +21,7 @@
   * [Roger Argueta](https://roga569.github.io/)
   * Madison Shimbo - [Homework](https://codenamemadison.github.io/hw03/index.html)
   * Dayana Alejandro - [Homework](https://dayana20.github.io/)
-  * Winsey Wu - [Homework](https://winseywu.github.io/week4/hw3)
+  * Winsey Wu - [Homework](https://winseywu.github.io/week4_1/hw3.html)
   * Coulson Liang - [Homework](https://yizhuo-liang.github.io/)
   * Xinran Shen - [Homework](https://xinranshen.github.io/xinran.github.io/week3.html)
   * [Johnlouis Dahhan](https://jdahhan.github.io/week3)
