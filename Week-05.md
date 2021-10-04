@@ -1,16 +1,20 @@
 ##### Class 08 - Monday October 4
+* Intro to [net.art](https://anthology.rhizome.org/)
+* Site Maps + Wireframes
 * CSS Positioning
-* Intro to net.art
-* Intro to pair programming / presentation project - HTML / CSS slide deck
+
 
 ##### HW for Wednesday
 * Do this [MDN CSS positioning tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning) - and apply both relative and absolute positing values to your class page. Post a link below and be prepared to talk about what you did in class on Wed. 
 * Read - [Web Work -  A History of NET.ART](http://oldobjectsnewideas.com/_reading/greene_netart.pdf)
   * your next project will be a pair programming presentation researching a NET.ART piece
-##### Positioning Assignment
+* Your next project will be a pair programming assignment. If you know who you would like to work with please let me know - otherwise we will automate pairs on Wednesday.
+
+##### Positioning Assignments:
 *
 
 ##### Class 09 - Wednesday October 6
 * Discuss NET.ART
+* Intro to pair programming / presentation project - HTML / CSS slide deck
 * Pair programming Studio
 ##### HW for Monday
