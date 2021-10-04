@@ -6,10 +6,10 @@
 
 ##### HW for Wednesday
 * Do this [MDN CSS positioning tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning) - and apply both relative and absolute positing values to your class page. Post a link below and be prepared to talk about what you did in class on Wed. 
-* Read - 
-1. [Web Work -  A History of NET.ART](http://oldobjectsnewideas.com/_reading/greene_netart.pdf)
-2. [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html)
-3. your next project will be **a pair programming and in class presentation** researching a NET.ART piece. If you know who you would like to work with please let me know - otherwise we will automate pairs on Wednesday.
+ * Read: [Web Work -  A History of NET.ART](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) + [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html)
+* Your next project will be **a pair programming and in class presentation** researching a NET.ART piece. If you know who you would like to work with please let me know - otherwise we will automate pairs on Wednesday.
+ 
+
 
 ##### Positioning Assignments:
 *
