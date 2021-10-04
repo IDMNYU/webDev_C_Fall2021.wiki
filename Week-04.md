@@ -46,3 +46,4 @@ Finish your classmate portrait post a link below
   * Madison Shimbo - [Homework](https://codenamemadison.github.io/hw04/index.html)
   * Winsey Wu - [Homework](https://winseywu.github.io/week4/class4.html)
 * Dayana Alejandro - [Homework](https://dayana20.github.io/portrait.html)
+  * [Roger Argueta](https://roga569.github.io/week4/)
