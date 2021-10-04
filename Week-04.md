@@ -47,3 +47,4 @@ Finish your classmate portrait post a link below
   * Winsey Wu - [Homework](https://winseywu.github.io/week4/class4.html)
   * Dayana Alejandro - [Homework](https://dayana20.github.io/portrait.html)
   * [Roger Argueta](https://roga569.github.io/week4/)
+  * Joy Zhu - [Homework](https://joyzhu219.github.io/joy.github.io/assignment04/index.html)
