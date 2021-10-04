@@ -43,3 +43,4 @@ Finish your classmate portrait post a link below
   * [Johnlouis Dahhan](https://jdahhan.github.io/week4)
   * Joe Schoen - [Homework](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/Portrait/index.html)
   * Stephen Shadrach [homework](https://stephencinema.github.io/assignments/assignment004/assignment004.html)
+  * Madison Shimbo - [Homework](https://codenamemadison.github.io/hw04/index.html)
