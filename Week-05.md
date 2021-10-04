@@ -1,4 +1,5 @@
 ##### Class 08 - Monday October 4
+* discuss HW
 * Intro to [net.art](https://anthology.rhizome.org/)
 * Site Maps + Wireframes
 * CSS Positioning
