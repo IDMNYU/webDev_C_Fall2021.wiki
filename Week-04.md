@@ -47,6 +47,7 @@ Finish your classmate portrait post a link below
   * Madison Shimbo - [Homework](https://codenamemadison.github.io/hw04/index.html)
   * Winsey Wu - [Homework](https://winseywu.github.io/week4/class4.html)
   * Dayana Alejandro - [Homework](https://dayana20.github.io/portrait.html)
+  * Enoch Jo - [Homework](https://ewj224.github.io/portrait/src/index.html)
   * [Roger Argueta](https://roga569.github.io/week4/)
   * Joy Zhu - [Homework](https://joyzhu219.github.io/joy.github.io/assignment04/index.html)
   * Coulson Liang - [Homework](https://yizhuo-liang.github.io/week04/portrait.html)
