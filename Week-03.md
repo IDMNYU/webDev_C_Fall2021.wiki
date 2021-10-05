@@ -26,6 +26,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 
 
 ###### Student work:
+* Enoch Jo - [Homework](http://127.0.0.1:3000/Week3/week3.html)
 * Joe Schoen - [Homework](https://drive.google.com/drive/folders/1_zXqSOyc5Yx0YZ6rWJ1aEEHRGWFrgtqr?usp=sharing)
 * Rachel Josepho - [Homework](https://drive.google.com/drive/folders/1-t1i0_nJGHMI9Ewrh1SqXy_10fX0Bgyv?usp=sharing)
 * Natalie Ching - [Homework](https://nataliekching.github.io/assignment2.html)
