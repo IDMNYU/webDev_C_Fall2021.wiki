@@ -14,6 +14,7 @@
 
 ##### Positioning Assignments:
 * Enoch Jo [Homework](https://ewj224.github.io/Week2/week5assignment.html)
+* [Rachel](https://rj1375.github.io/assignments/week005/Week005landing.html)
 
 ##### Class 09 - Wednesday October 6
 * Discuss NET.ART
