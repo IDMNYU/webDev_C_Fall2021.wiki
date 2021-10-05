@@ -28,7 +28,7 @@ Finish cleaning the fridge exercise
 ##### Student work:
 * rebecca- [my homework](https://twitter.com/rebeccaleopold/status/1356714906289111046/photo/1)
 * [Johnlouis](https://imgur.com/a/BO8KJxJ)
-* Enoch Jo - [Homework](http://127.0.0.1:3000/Week2/week1.html)
+* Enoch Jo - [Homework](https://ewj224.github.io/Week2/week1.html)
 * Dayana Alejandro - [homework](https://drive.google.com/drive/u/1/folders/1A583VljKbzEX7YMlF5JywY--vr0yckJd)
 * [Xinran Shen](https://drive.google.com/drive/folders/1JrydhbRrUSiiWGKdmUsPskXVlKnkOGIn)
 * Joy Zhu - [homework](https://drive.google.com/drive/folders/1pWD4MeRCoOuc2iOXjulOxR-9UorPDU_j?usp=sharing)
