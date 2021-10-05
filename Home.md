@@ -16,7 +16,7 @@ Class participants
 * Enoch Jo 🎶 
 * Johnlouis Dahhan 👨🏽‍💻 [page](https://jdahhan.github.io)
 * Coulson Liang 😅  - [Homepage](https://yizhuo-liang.github.io/)
-* Rachel Josepho 👽 - [Website](https://rj1375.github.io/)
+* Rachel Josepho(https://rj1375.github.io/) 👽
 * Anna Vandehey 🦦
 * Madison Shimbo 🥸 - [Homepage](https://codenamemadison.github.io/)
 * Nick Kim 📱 - [page](https://njk326.github.io/webdev/)
