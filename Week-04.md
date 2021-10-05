@@ -27,7 +27,7 @@
   * [Johnlouis Dahhan](https://jdahhan.github.io/week3)
   * Joy Zhu - [Homework](https://joyzhu219.github.io/joy.github.io/assignment03/index.html)
   * Rachel - [homework](https://drive.google.com/drive/folders/1-t1i0_nJGHMI9Ewrh1SqXy_10fX0Bgyv?usp=sharing)
-
+  * Enoch - [Homework](https://ewj224.github.io/Week2/week1.html)
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
