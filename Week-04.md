@@ -20,6 +20,7 @@
   * Stephen Shadrach [homework](https://stephencinema.github.io/assignments/assignment003/assignment003.html)
   * [Roger Argueta](https://roga569.github.io/)
   * Madison Shimbo - [Homework](https://codenamemadison.github.io/hw03/index.html)
+  * Enoch Jo - [Homework](https://ewj224.github.io/Week2/week1.html)
   * Dayana Alejandro - [Homework](https://dayana20.github.io/)
   * Winsey Wu - [Homework](https://winseywu.github.io/week4_1/hw3.html)
   * Coulson Liang - [Homework](https://yizhuo-liang.github.io/)
@@ -27,7 +28,7 @@
   * [Johnlouis Dahhan](https://jdahhan.github.io/week3)
   * Joy Zhu - [Homework](https://joyzhu219.github.io/joy.github.io/assignment03/index.html)
   * Rachel - [homework](https://drive.google.com/drive/folders/1-t1i0_nJGHMI9Ewrh1SqXy_10fX0Bgyv?usp=sharing)
-  * Enoch - [Homework](https://ewj224.github.io/Week2/week1.html)
+  
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
