@@ -17,6 +17,7 @@
 * [Rachel](https://rj1375.github.io/assignments/week005/Week005landing.html)
 * Xinran [Homework](https://xinranshen.github.io/xinran.github.io/)
 * Joe Schoen [Homework](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
+* Stephen Shadrach [https://stephencinema.github.io/assignments/assignment005/assignment005.html]
 
 
 ##### Class 09 - Wednesday October 6
