@@ -24,6 +24,7 @@
 * Coulson Liang [Homework](https://yizhuo-liang.github.io/week05/week05.html)
 * [Roger Argueta](https://roga569.github.io/)
 * Madison Shimbo - [Homework](https://codenamemadison.github.io/)
+* Elizabeth Mendoza- [Homework](https://elizabeth-12324.github.io/homework5.html)
 
 
 ##### Class 09 - Wednesday October 6
