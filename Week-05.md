@@ -25,7 +25,7 @@
 * [Roger Argueta](https://roga569.github.io/)
 * Madison Shimbo - [Homework](https://codenamemadison.github.io/)
 * Elizabeth Mendoza- [Homework](https://elizabeth-12324.github.io/homework5.html)
-* Johnlouis Dahhan - [Homework](https://jdahhan.github.io/)
+* [Johnlouis Dahhan](https://jdahhan.github.io/)
 
 
 ##### Class 09 - Wednesday October 6
