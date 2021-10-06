@@ -30,6 +30,6 @@
 
 ##### Class 09 - Wednesday October 6
 * Discuss NET.ART
-* Intro to pair programming / presentation project - HTML / CSS slide deck
+* [Intro to pair programming / presentation project - HTML / CSS slide deck](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week05/net_art.md)
 * Pair programming Studio
 ##### HW for Monday
