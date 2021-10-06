@@ -19,6 +19,7 @@
 * Joe Schoen [Homework](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
 * Stephen Shadrach [homework](https://stephencinema.github.io/assignments/assignment005/assignment005.html)
 * Winsey Wu [HW](https://winseywu.github.io/)
+* Joy Zhu [Homework](https://joyzhu219.github.io/joy.github.io/)
 
 
 ##### Class 09 - Wednesday October 6
