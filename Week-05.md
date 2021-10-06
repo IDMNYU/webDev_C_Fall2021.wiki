@@ -16,6 +16,7 @@
 * Enoch Jo [Homework](https://ewj224.github.io/Week2/week5assignment.html)
 * [Rachel](https://rj1375.github.io/assignments/week005/Week005landing.html)
 * Xinran [Homework](https://xinranshen.github.io/xinran.github.io/)
+* Joe Schoen [Homework](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
 
 
 ##### Class 09 - Wednesday October 6
