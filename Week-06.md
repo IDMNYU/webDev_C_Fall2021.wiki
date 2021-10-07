@@ -1,7 +1,7 @@
 ##### Class 10 - Tuesday October 12 (NYU runs on a Monday schedule)
 * class will be optional and remote. 
 NET.ART Pairs:
-1. Winsey + Dayana
+1. Winsey + Dayana - MOUCHETTE by MARTINE NEDDAM
 2. elizabeth + madison
 3. johnlouis + enoch
 4. stephan + colsan
