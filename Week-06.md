@@ -7,7 +7,7 @@ NET.ART Pairs:
 4. stephan + colsan
 5. roger + joe - _netart latino database_ by Brian Mackern
 6. stepahn + xinran
-7. joy + rachel
+7. joy + rachel :: Lauren Lee McCarthy
 
 ##### [📂 net.art project prompt](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week05/net_art.md)
 ##### Class 11 - Wednesday October 13
