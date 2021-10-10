@@ -3,7 +3,7 @@
 NET.ART Pairs:
 1. Winsey + Dayana - MOUCHETTE by Martine Neddam
 2. elizabeth + madison
-3. johnlouis + enoch
+3. johnlouis + enoch - Life Sharing by Eva and Franco Mattes
 4. stephan + colsan
 5. roger + joe - _netart latino database_ by Brian Mackern
 6. stepahn + xinran
