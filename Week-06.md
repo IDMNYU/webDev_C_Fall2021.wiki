@@ -6,7 +6,7 @@ NET.ART Pairs:
 3. johnlouis + enoch - Life Sharing by Eva and Franco Mattes
 4. stephan + colsan
 5. roger + joe - _netart latino database_ by Brian Mackern
-6. stepahn + xinran
+6. stephen + xinran - Marisa's American Idol Audition Training Blog
 7. joy + rachel :: Lauren Lee McCarthy
 
 ##### [📂 net.art project prompt](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week05/net_art.md)
