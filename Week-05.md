@@ -34,3 +34,4 @@
 * [Intro to pair programming / presentation project - HTML / CSS slide deck](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week05/net_art.md)
 * Pair programming Studio
 ##### HW for Monday
+* Joe Schoen [Artwork](http://podrida.netart.org.uy/sipad/NETART_LATINO_DATABASE.pdf)
