@@ -7,7 +7,7 @@ NET.ART Pairs:
 4. stephan + coulson - Garlic = Rich Air
 5. roger + joe - _netart latino database_ by Brian Mackern
 6. stephen + xinran - Marisa's American Idol Audition Training Blog
-7. joy + rachel - Lauren Lee McCarthy[http://www.chronusartcenter.org/en/cac-exhibition-aidelivered-theabject/]
+7. joy + rachel - [Lauren Lee McCarthy](http://www.chronusartcenter.org/en/cac-exhibition-aidelivered-theabject/)
 
 ##### [📂 net.art project prompt](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week05/net_art.md)
 ##### Class 11 - Wednesday October 13
