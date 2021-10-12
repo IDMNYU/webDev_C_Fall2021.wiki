@@ -26,6 +26,7 @@
 * Madison Shimbo - [Homework](https://codenamemadison.github.io/)
 * Elizabeth Mendoza- [Homework](https://elizabeth-12324.github.io/homework5.html)
 * [Johnlouis Dahhan](https://jdahhan.github.io/)
+* Natalie Ching - [Homework](https://nataliekching.github.io/)
 
 
 ##### Class 09 - Wednesday October 6
