@@ -52,3 +52,5 @@ Finish your classmate portrait post a link below
   * Joy Zhu - [Homework](https://joyzhu219.github.io/joy.github.io/assignment04/index.html)
   * Coulson Liang - [Homework](https://yizhuo-liang.github.io/week04/portrait.html)
   * Elizabeth- https://elizabeth-12324.github.io/portraitAssignment.html
+  * Natalie Ching - [Homework](https://nataliekching.github.io/assignment_4.html)
+
