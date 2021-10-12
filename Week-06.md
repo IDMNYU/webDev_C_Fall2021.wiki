@@ -6,7 +6,7 @@ NET.ART Pairs:
 3. johnlouis + enoch - Life Sharing by Eva and Franco Mattes
 4. stephan + coulson - Garlic = Rich Air
 5. roger + joe - _netart latino database_ by Brian Mackern
-6. stephen + xinran - [Marisa's American Idol Audition Training Blog] (https://anthology.rhizome.org/marisa-s-american-idol-audition-training-blog)
+6. stephen + xinran - [Marisa's American Idol Audition Training Blog](https://anthology.rhizome.org/marisa-s-american-idol-audition-training-blog)
 7. joy + rachel - [Lauren Lee McCarthy](http://www.chronusartcenter.org/en/cac-exhibition-aidelivered-theabject/)
 
 ##### [📂 net.art project prompt](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week05/net_art.md)
