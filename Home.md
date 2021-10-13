@@ -19,4 +19,4 @@ Class participants
 * [Rachel Josepho](https://rj1375.github.io/site.html) 👽
 * Anna Vandehey 🦦
 * Madison Shimbo 🥸 - [Homepage](https://codenamemadison.github.io/)
-* Nick Kim 📱 - [page](https://njk326.github.io/webdev/)
+* Nick Kim 📱 - [page](https://njk326.github.io/webdev/index.html)
