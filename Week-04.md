@@ -29,6 +29,7 @@
   * Joy Zhu - [Homework](https://joyzhu219.github.io/joy.github.io/assignment03/index.html)
   * Rachel - [homework](https://drive.google.com/drive/folders/1-t1i0_nJGHMI9Ewrh1SqXy_10fX0Bgyv?usp=sharing)
   * Natalie Ching - [Homework](https://nataliekching.github.io/assignment_3.html)
+  * Nick Kim - [Homework](https://njk326.github.io/webdev/week4/assignment3.html)
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
@@ -37,7 +38,6 @@
 
 ###### Assignment for Monday
 Finish your classmate portrait post a link below
-
 
 
   * Xinran Shen - [Homework](https://xinranshen.github.io/xinran.github.io/week4.html)
@@ -53,4 +53,4 @@ Finish your classmate portrait post a link below
   * Coulson Liang - [Homework](https://yizhuo-liang.github.io/week04/portrait.html)
   * Elizabeth- https://elizabeth-12324.github.io/portraitAssignment.html
   * Natalie Ching - [Homework](https://nataliekching.github.io/assignment_4.html)
-
+  * Nick Kim - [Homework](https://njk326.github.io/webdev/week4/assignment4.html)
