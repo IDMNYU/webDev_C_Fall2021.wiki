@@ -27,6 +27,7 @@
 * Elizabeth Mendoza- [Homework](https://elizabeth-12324.github.io/homework5.html)
 * [Johnlouis Dahhan](https://jdahhan.github.io/)
 * Natalie Ching - [Homework](https://nataliekching.github.io/)
+* Nick Kim - [Homework](https://njk326.github.io/webdev/index.html)
 
 
 ##### Class 09 - Wednesday October 6
