@@ -3,7 +3,7 @@
 NET.ART Pairs:
 1. Winsey + Dayana - [MOUCHETTE](https://anthology.rhizome.org/mouchette) by Martine Neddam
 2. elizabeth + madison
-3. johnlouis + enoch - Life Sharing by Eva and Franco Mattes
+3. johnlouis + enoch - [Life Sharing by Eva and Franco Mattes](http://lifesharing.rhizome.org/)
 4. stephan + coulson - [Garlic = Rich Air](https://anthology.rhizome.org/garlic-rich-air)
 5. roger + joe - [_netart latino database_ by Brian Mackern](meiac.es/latino/index.html)
 6. stephen + xinran - [Marisa's American Idol Audition Training Blog](https://anthology.rhizome.org/marisa-s-american-idol-audition-training-blog)
