@@ -42,3 +42,4 @@ Finish cleaning the fridge exercise
 * Winsey Wu - [Homework](https://drive.google.com/drive/u/0/folders/1kGwiHB6tHbYBkaEU0z5uupOCvsfDO-mt)
 * Stephen Shadrach [my Homework](https://drive.google.com/drive/folders/1THq3BF4Po7yqd3CUS7vjhfs4VJtjHQMr?usp=sharing)
 * Rachel Josepho [Homework](https://drive.google.com/file/d/1DYhaihi0qt8HMsidnSChT1JfELodZViG/view?usp=sharing)
+* Nick Kim - [Homework] (https://njk326.github.io/webdev/week2/assignment1.html)
