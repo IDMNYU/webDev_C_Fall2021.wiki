@@ -1,6 +1,6 @@
 ##### Class 12 - Monday October 18
-* NET.ART Pair programming studio
-
+NET.ART Pair programming studio
+###### [Responsive lecture notes](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week07/week07_respnsv.pdf)
 ##### Class 13 - Wednesday October 20
 NET.ART Presentations!
 * group 1
