@@ -2,7 +2,7 @@
 * class will be optional and remote. 
 NET.ART Pairs:
 1. Winsey + Dayana - [MOUCHETTE](https://anthology.rhizome.org/mouchette) by Martine Neddam
-2. elizabeth + madison
+2. elizabeth + madison - [The Game: The Game] (https://anthology.rhizome.org/the-game-the-game)
 3. johnlouis + enoch - [Life Sharing by Eva and Franco Mattes](http://lifesharing.rhizome.org/)
 4. stephan + coulson - [Garlic = Rich Air](https://anthology.rhizome.org/garlic-rich-air)
 5. roger + joe - [_netart latino database_ by Brian Mackern](meiac.es/latino/index.html)
