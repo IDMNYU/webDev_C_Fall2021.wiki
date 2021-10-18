@@ -9,6 +9,7 @@ NET.ART Pairs:
 6. stephen + xinran - [Marisa's American Idol Audition Training Blog](https://anthology.rhizome.org/marisa-s-american-idol-audition-training-blog)
 7. joy + rachel - [Lauren Lee McCarthy](http://www.chronusartcenter.org/en/cac-exhibition-aidelivered-theabject/)
 8. Natalie + Anna - [My Boyfriend Came Back from War by Olia Lialina](https://anthology.rhizome.org/my-boyfriend-came-back-from-the-war)
+9. Nick + Sui - [Constant Dullaart](https://constantdullaart.com/)
 
 ##### [📂 net.art project prompt](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week05/net_art.md)
 ##### Class 11 - Wednesday October 13
