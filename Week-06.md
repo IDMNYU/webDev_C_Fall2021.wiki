@@ -8,6 +8,7 @@ NET.ART Pairs:
 5. roger + joe - [_netart latino database_ by Brian Mackern](meiac.es/latino/index.html)
 6. stephen + xinran - [Marisa's American Idol Audition Training Blog](https://anthology.rhizome.org/marisa-s-american-idol-audition-training-blog)
 7. joy + rachel - [Lauren Lee McCarthy](http://www.chronusartcenter.org/en/cac-exhibition-aidelivered-theabject/)
+8. Natalie + Anna - [My Boyfriend Came Back from War by Olia Lialina](https://anthology.rhizome.org/my-boyfriend-came-back-from-the-war)
 
 ##### [📂 net.art project prompt](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week05/net_art.md)
 ##### Class 11 - Wednesday October 13
