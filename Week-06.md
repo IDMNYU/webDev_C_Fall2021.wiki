@@ -11,4 +11,4 @@ NET.ART Pairs:
 
 ##### [📂 net.art project prompt](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week05/net_art.md)
 ##### Class 11 - Wednesday October 13
-* Pair programming net.art studio
+* Class cancelled :(
