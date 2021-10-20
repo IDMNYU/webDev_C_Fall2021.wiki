@@ -11,7 +11,7 @@ NET.ART Presentations!
 * [Johnlouis Dahhan, Enoch Jo](https://jdahhan.github.io/week5)
 * [Xinran Shen, Stephen Shadrach](https://xinranshen.github.io/midtermproj-main/)
 * [Joy Zhu, Rachel Josepho](https://joyzhu219.github.io/joy.github.io/week006/index.html)
-* [Coulson Stephan](https://yizhuo-liang.github.io/webDevIntro/midterm/intro.html)
+* [Coulson Stephan](https://yizhuo-liang.github.io/webDevIntro/midterm/frame.html)
 * [Dayana Alejandro, Winsey Wu](https://dayana20.github.io/mouchette_project/index.html)
 * [Nick Kim, Sui Li](https://njk326.github.io/constant_dullaart)
 
