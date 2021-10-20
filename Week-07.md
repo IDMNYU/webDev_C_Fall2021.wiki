@@ -12,6 +12,7 @@ NET.ART Presentations!
 * [Xinran Shen, Stephen Shadrach](https://xinranshen.github.io/midtermproj-main/overview.html)
 * [Joy Zhu, Rachel Josepho](https://joyzhu219.github.io/joy.github.io/week006/index.html)
 * [Coulson Stephan](https://yizhuo-liang.github.io/webDevIntro/midterm/intro.html)
+* [Dayana Alejandro, Winsey Wu](https://dayana20.github.io/mouchette_project/index.html)
 
 ##### Assignemnt for Monday
 * Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) and [Grid Garden](https://cssgridgarden.com/)
