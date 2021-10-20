@@ -5,7 +5,7 @@ Class participants
 * Rebecca insert emoji here
 * Dayana 🌸 - [page](https://dayana20.github.io/)
 * Stephen ⛷ - [website](https://stephencinema.github.io)
-* Sui Li 🦙 [website](https://suilichan.github.io/suili.github.io/)
+* Sui Li 🦙 
 * Joe Schoen 🙂 [website](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
 * Elizabeth Mendoza 🐳 
 * Winsey Wu 🧬 - [page](https://winseywu.github.io/)
