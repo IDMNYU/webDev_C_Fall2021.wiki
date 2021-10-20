@@ -9,6 +9,7 @@ NET.ART Presentations!
 *
 * [Joe Schoen, Roger Argueta](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
 * [Johnlouis Dahhan, Enoch Jo](https://jdahhan.github.io/week5)
+* [Xinran Shen, Stephen Shadrach] (https://xinranshen.github.io/midtermproj-main/overview.html)
 
 ##### Assignemnt for Monday
 * Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) and [Grid Garden](https://cssgridgarden.com/)
