@@ -9,7 +9,7 @@ NET.ART Presentations!
 * [Anna Vandehey and Natalie Ching](https://annavandehey.github.io/olialialina.html)
 * [Joe Schoen, Roger Argueta](https://roga569.github.io/week7/index.html)
 * [Johnlouis Dahhan, Enoch Jo](https://jdahhan.github.io/week5)
-* [Xinran Shen, Stephen Shadrach](https://xinranshen.github.io/midtermproj-main/overview.html)
+* [Xinran Shen, Stephen Shadrach](https://xinranshen.github.io/midtermproj-main/)
 * [Joy Zhu, Rachel Josepho](https://joyzhu219.github.io/joy.github.io/week006/index.html)
 * [Coulson Stephan](https://yizhuo-liang.github.io/webDevIntro/midterm/intro.html)
 * [Dayana Alejandro, Winsey Wu](https://dayana20.github.io/mouchette_project/index.html)
