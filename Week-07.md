@@ -7,7 +7,7 @@ NET.ART Presentations!
 * group 2
 * etc
 * [Anna Vandehey and Natalie Ching](https://annavandehey.github.io/olialialina.html)
-* [Joe Schoen, Roger Argueta](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
+* [Joe Schoen, Roger Argueta](https://roga569.github.io/week7/index.html)
 * [Johnlouis Dahhan, Enoch Jo](https://jdahhan.github.io/week5)
 * [Xinran Shen, Stephen Shadrach](https://xinranshen.github.io/midtermproj-main/overview.html)
 * [Joy Zhu, Rachel Josepho](https://joyzhu219.github.io/joy.github.io/week006/index.html)
