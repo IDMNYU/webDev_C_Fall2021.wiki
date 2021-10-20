@@ -7,7 +7,7 @@ NET.ART Presentations!
 * group 2
 * etc
 *
-*[Joe Schoen, Roger Argueta](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
+* [Joe Schoen, Roger Argueta](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
 * [Johnlouis Dahhan, Enoch Jo](https://jdahhan.github.io/week5)
 
 ##### Assignemnt for Monday
