@@ -6,7 +6,8 @@ NET.ART Presentations!
 * group 1
 * group 2
 * etc
-*[Joe Schoen, Roger Argueta](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
+*
+[Joe Schoen, Roger Argueta](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
 
 ##### Assignemnt for Monday
 * Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) and [Grid Garden](https://cssgridgarden.com/)
