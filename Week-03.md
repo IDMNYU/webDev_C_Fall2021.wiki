@@ -41,3 +41,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Coulson Liang - [Assignment 2](https://yizhuo-liang.github.io/week03/week03.html)
 * Stephen Shadrach [assignment 002](https://stephencinema.github.io/assignments/assignment002/assignment002.html)
 * Nick Kim - [Homework](https://njk326.github.io/webdev/week3/assignment2.html)
+* Sui Li Chan - [Homework](https://suilichan.github.io/week03/Poster.html)
