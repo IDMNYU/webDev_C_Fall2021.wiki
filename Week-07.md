@@ -20,6 +20,7 @@ NET.ART Presentations!
 * Read: [The Ecstasy of Communication](http://oldobjectsnewideas.com/_reading/baudrillard_theEcstasyofComunication.pdf) - Jean Baudrillard, 1988
 * Create a web page using Flex + Grid display to write or create a response to the reading. 
 * Joe Schoen [Homework](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/Assignment_07/Assignment_07.html)
+* Enoch Jo [Homework](https://ewj224.github.io/week7/readingResponse.html)
 
 ##### temp presentatino order
 ['Liang,Coulson', 'Shadrach,Stephen', 'Dahhan,Johnlouis', 'Shimbo,Madison', 'Shen,Xinran', 'Jo,Enoch', 'Wu,Winsey', 'Alejandro,Dayana', 'Mendoza,Elizabeth', 'Schoen,Joe', 'Ching,Natalie', 'Doan,Stephan', 'Zhu,Joy']
