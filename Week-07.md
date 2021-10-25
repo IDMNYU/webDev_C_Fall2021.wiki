@@ -23,6 +23,7 @@ NET.ART Presentations!
 * Enoch Jo [Homework](https://ewj224.github.io/week7/readingResponse.html)
 * Xinran Shen [Homework](https://xinranshen.github.io/xinran.github.io/week7.html)
 * Coulson Liang [HW](https://yizhuo-liang.github.io/webDevIntro/week07/week07.html)
+* Stephen Shadrach [homework](https://stephencinema.github.io/assignments/assignment006/assignment006.html)
 * Joy Zhu [Homework](https://joyzhu219.github.io/joy.github.io/week07/index.html)
 * Sui Li Chan [Homework](https://suilichan.github.io/week07/ReadingResponse.html)
 * [Johnlouis Dahhan](https://jdahhan.github.io/week7/)
