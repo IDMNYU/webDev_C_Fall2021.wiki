@@ -28,4 +28,4 @@ NET.ART Presentations!
 * [Johnlouis Dahhan](https://jdahhan.github.io/week7/)
 
 ##### temp presentatino order
-['Liang,Coulson', 'Shadrach,Stephen', 'Dahhan,Johnlouis', 'Shimbo,Madison', 'Shen,Xinran', 'Jo,Enoch', 'Wu,Winsey', 'Alejandro,Dayana', 'Mendoza,Elizabeth', 'Schoen,Joe', 'Ching,Natalie', 'Doan,Stephan', 'Zhu,Joy']
+['Liang,Coulson', 'Shadrach,Stephen', 'Dahhan,Johnlouis', 'Shimbo,Madison', 'Shen,Xinran', 'Jo,Enoch','Mendoza,Elizabeth', 'Ching,Natalie', 'Doan,Stephan', 'Zhu,Joy']
