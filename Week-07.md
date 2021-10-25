@@ -23,6 +23,7 @@ NET.ART Presentations!
 * Enoch Jo [Homework](https://ewj224.github.io/week7/readingResponse.html)
 * Xinran Shen [Homework](https://xinranshen.github.io/xinran.github.io/week7.html)
 * Coulson Liang [HW](https://yizhuo-liang.github.io/webDevIntro/week07/week07.html)
+* Joy Zhu [Homework](https://joyzhu219.github.io/joy.github.io/week07/index.html)
 
 ##### temp presentatino order
 ['Liang,Coulson', 'Shadrach,Stephen', 'Dahhan,Johnlouis', 'Shimbo,Madison', 'Shen,Xinran', 'Jo,Enoch', 'Wu,Winsey', 'Alejandro,Dayana', 'Mendoza,Elizabeth', 'Schoen,Joe', 'Ching,Natalie', 'Doan,Stephan', 'Zhu,Joy']
