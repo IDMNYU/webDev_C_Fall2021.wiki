@@ -19,6 +19,7 @@ NET.ART Presentations!
 * Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) and [Grid Garden](https://cssgridgarden.com/)
 * Read: [The Ecstasy of Communication](http://oldobjectsnewideas.com/_reading/baudrillard_theEcstasyofComunication.pdf) - Jean Baudrillard, 1988
 * Create a web page using Flex + Grid display to write or create a response to the reading. 
+#### readings / responsive responses
 * Joe Schoen [Homework](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/Assignment_07/Assignment_07.html)
 * Enoch Jo [Homework](https://ewj224.github.io/week7/readingResponse.html)
 * Xinran Shen [Homework](https://xinranshen.github.io/xinran.github.io/week7.html)
