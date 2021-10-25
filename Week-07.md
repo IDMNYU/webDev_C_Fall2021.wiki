@@ -29,6 +29,6 @@ NET.ART Presentations!
 * Sui Li Chan [Homework](https://suilichan.github.io/week07/ReadingResponse.html)
 * [Johnlouis Dahhan](https://jdahhan.github.io/week7/)
 * [Dayana Alejandro](https://dayana20.github.io/assignment4.html)
-* Elizabeth Mendoza (https://elizabeth-12324.github.io/week07Assignment.html)
+* Elizabeth Mendoza [Homework](https://elizabeth-12324.github.io/week07Assignment.html)
 
 ##### temp presentatino order
