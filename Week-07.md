@@ -28,5 +28,6 @@ NET.ART Presentations!
 * Joy Zhu [Homework](https://joyzhu219.github.io/joy.github.io/week07/index.html)
 * Sui Li Chan [Homework](https://suilichan.github.io/week07/ReadingResponse.html)
 * [Johnlouis Dahhan](https://jdahhan.github.io/week7/)
+* [Dayana Alejandro](https://dayana20.github.io/assignment4.html)
 
 ##### temp presentatino order
