@@ -30,5 +30,6 @@ NET.ART Presentations!
 * [Johnlouis Dahhan](https://jdahhan.github.io/week7/)
 * [Dayana Alejandro](https://dayana20.github.io/assignment4.html)
 * Elizabeth Mendoza [Homework](https://elizabeth-12324.github.io/week07Assignment.html)
+* Nick Kim [Homework](https://njk326.github.io/webdev/week7/assignment6.html)
 
 ##### temp presentatino order
