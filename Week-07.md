@@ -32,5 +32,6 @@ NET.ART Presentations!
 * Elizabeth Mendoza [Homework](https://elizabeth-12324.github.io/week07Assignment.html)
 * Nick Kim [Homework](https://njk326.github.io/webdev/week7/assignment6.html)
 * [Roger Argueta](https://roga569.github.io/week7/index.html)
+* Natalie Ching [Homework](https://nataliekching.github.io/flex_gridbox.html)
 
 ##### temp presentatino order
