@@ -28,7 +28,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 ###### Student work:
 * Enoch Jo - [Homework](https://ewj224.github.io/Week3/week3.html)
 * Joe Schoen - [Homework](https://drive.google.com/drive/folders/1_zXqSOyc5Yx0YZ6rWJ1aEEHRGWFrgtqr?usp=sharing)
-* Rachel Josepho - [Homework](https://drive.google.com/drive/folders/1-t1i0_nJGHMI9Ewrh1SqXy_10fX0Bgyv?usp=sharing)
+* Rachel - [Homework](https://rj1375.github.io/week003.html)
 * Natalie Ching - [Homework](https://nataliekching.github.io/assignment2.html)
 * Elizabeth Mendoza- https://elizabeth-12324.github.io/hw2.html
 * Roger Argueta - ["Poster"](https://roga569.github.io/week3/index.html)
