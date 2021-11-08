@@ -8,6 +8,7 @@
 * Dayana Alejandro - [Prototype](https://dayana20.github.io/web_midterm/)
 * Natalie Ching - [Prototype](https://nataliekching.github.io/midterm.html)
 * Elizabeth Mendoza- [Protoype](https://elizabeth-12324.github.io/Midterm/index.html)
+* stephen shadrach - [prototype](https://stephencinema.github.io/assignments/midterm/home.html)
 ##### Class 19 - Wednesday November 10
 * DUE - final *live* projects posted to the wiki. 
   * In class critique. 
