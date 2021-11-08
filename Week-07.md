@@ -33,6 +33,6 @@ NET.ART Presentations!
 * Nick Kim [Homework](https://njk326.github.io/webdev/week7/assignment6.html)
 * [Roger Argueta](https://roga569.github.io/week7/index.html)
 * Natalie Ching [Homework](https://nataliekching.github.io/flex_gridbox.html)
-* Rachel's [week 7](rj1375.github.io/week007.html)
+* Rachel's [week 7](https://rj1375.github.io/week007.html)
 
 ##### temp presentatino order
