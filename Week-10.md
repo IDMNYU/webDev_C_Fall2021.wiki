@@ -3,6 +3,7 @@
 * Joe Schoen-[User Testing Prototype](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/Midterm_Project/midterm_title.html)
 * rachel's [current prototype](https://rj1375.github.io/portfolio/index.html)
 * Anna's [current prototype](https://annavandehey.github.io/animation/mainpage.html)
+* Nick [prototype](https://njk326.github.io/webdev/week10/prototype.html)
 ##### Class 19 - Wednesday November 10
 * DUE - final *live* projects posted to the wiki. 
   * In class critique. 
