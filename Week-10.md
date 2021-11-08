@@ -6,6 +6,7 @@
 * Nick [prototype](https://njk326.github.io/webdev/week10/prototype.html)
 * [Roger's Prototype](https://roga569.github.io/midterm/index.html)
 * Dayana Alejandro - [Prototype](https://dayana20.github.io/web_midterm/)
+* Natalie Ching - [Prototype](https://nataliekching.github.io/midterm.html)
 ##### Class 19 - Wednesday November 10
 * DUE - final *live* projects posted to the wiki. 
   * In class critique. 
