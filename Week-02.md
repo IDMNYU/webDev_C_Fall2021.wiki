@@ -41,6 +41,6 @@ Finish cleaning the fridge exercise
 * Coulson Liang - [Homework](https://drive.google.com/drive/folders/12Z9RyrFtPSOCXGqE-UljVtO-V81fr8_C?usp=sharing)
 * Winsey Wu - [Homework](https://drive.google.com/drive/u/0/folders/1kGwiHB6tHbYBkaEU0z5uupOCvsfDO-mt)
 * Stephen Shadrach [my Homework](https://drive.google.com/drive/folders/1THq3BF4Po7yqd3CUS7vjhfs4VJtjHQMr?usp=sharing)
-* Rachel Josepho [Homework](https://drive.google.com/file/d/1DYhaihi0qt8HMsidnSChT1JfELodZViG/view?usp=sharing)
+* Rachel [Homework](https://rj1375.github.io/week002.html)
 * Nick Kim - [Homework](https://njk326.github.io/webdev/week2/assignment1.html)
 * Sui Li Chan - [Homework](https://drive.google.com/drive/folders/1TfCpiWBiMKQ9yzA-WoQEz1jKqeLNlm_7?usp=sharing)
