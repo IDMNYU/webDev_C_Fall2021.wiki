@@ -1,7 +1,7 @@
 ##### Class 18 - Monday November 8
 * DUE - a prototype for in class user testing
 * Joe Schoen-[User Testing Prototype](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/Midterm_Project/midterm_title.html)
-* rachel(https://rj1375.github.io/assignments/portfolio/index.html)
+* rachel's [current prototype](https://rj1375.github.io/assignments/portfolio/index.html)
 ##### Class 19 - Wednesday November 10
 * DUE - final *live* projects posted to the wiki. 
   * In class critique. 
