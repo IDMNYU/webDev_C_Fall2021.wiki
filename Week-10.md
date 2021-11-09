@@ -13,4 +13,4 @@
 * DUE - final *live* projects posted to the wiki. 
   * In class critique. 
 ##### Midterm Projects
-* Joe Schoen - [Midterm Project](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/Midterm_Project/midterm_title.html)
+* Joe Schoen - [Midterm Project](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
