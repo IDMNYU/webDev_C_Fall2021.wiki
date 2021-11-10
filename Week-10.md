@@ -29,4 +29,4 @@
 * Xinran Shen - [Midterm](https://xinranshen.github.io/metrostory-main/)
 * Stephen Shadrach [midterm](https://stephencinema.github.io/assignments/midterm/home.html)
 
-['Shadrach,Stephen', 'Kim,Nick', 'Liang,Coulson', 'Schoen,Joe', 'Wu,Winsey', 'Vandehey,Anna', 'Shen,Xinran', 'Mendoza,Elizabeth', 'Argueta,Roger', 'Doan,Stephan', 'Ching,Natalie', 'Alejandro,Dayana', 'Jo,Enoch', 'Zhu,Joy', 'Josepho,Rachel', 'Dahhan,Johnlouis', 'Shimbo,Madison', 'Chan,Sui Li']
+['Shen,Xinran', 'Mendoza,Elizabeth', 'Argueta,Roger', 'Doan,Stephan', 'Ching,Natalie', 'Alejandro,Dayana', 'Jo,Enoch', 'Zhu,Joy', 'Josepho,Rachel', 'Dahhan,Johnlouis', 'Shimbo,Madison', 'Chan,Sui Li']
