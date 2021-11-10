@@ -13,6 +13,7 @@
 * DUE - final *live* projects posted to the wiki. 
   * In class critique. 
 ##### Midterm Projects
+* Coulson Liang - [Midterm](https://yizhuo-liang.github.io/web-dev/portfolio/index.html)
 * Joe Schoen - [Midterm Project](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
 * Johnlouis Dahhan - [Midterm Project](https://jdahhan.github.io/midterm)
 * [Roger Argueta](https://roga569.github.io/midterm/index.html)
