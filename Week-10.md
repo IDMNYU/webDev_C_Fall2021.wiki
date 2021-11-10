@@ -17,3 +17,4 @@
 * Johnlouis Dahhan - [Midterm Project](https://jdahhan.github.io/midterm)
 * [Roger Argueta](https://roga569.github.io/midterm/index.html)
 * Natalie Ching - [Midterm Project](https://nataliekching.github.io/midterm.html)
+* rachel's [midterm project](https://rj1375.github.io/portfolio/works.html)
