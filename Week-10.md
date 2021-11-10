@@ -20,3 +20,4 @@
 * Natalie Ching - [Midterm Project](https://nataliekching.github.io/midterm.html)
 * rachel's [midterm project](https://rj1375.github.io/portfolio/works.html)
 * Sui Li Chan - [Midterm](https://suilichan.github.io/week10/about.html)
+* Anna Vandehey - [Midterm](https://annavandehey.github.io/animation/mainpage.html)
