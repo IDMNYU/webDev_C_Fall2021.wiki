@@ -27,3 +27,5 @@
 * Winsey Wu - [Midterm](https://winseywu.github.io/midterm/index.html)
 * Joy Zhu - [Midterm](https://joyzhu219.github.io/joy.github.io/week09/index.html)
 * Xinran Shen - [Midterm](https://xinranshen.github.io/metrostory-main/)
+
+['Shadrach,Stephen', 'Kim,Nick', 'Liang,Coulson', 'Schoen,Joe', 'Wu,Winsey', 'Vandehey,Anna', 'Shen,Xinran', 'Mendoza,Elizabeth', 'Argueta,Roger', 'Doan,Stephan', 'Ching,Natalie', 'Alejandro,Dayana', 'Jo,Enoch', 'Zhu,Joy', 'Josepho,Rachel', 'Dahhan,Johnlouis', 'Shimbo,Madison', 'Chan,Sui Li']
