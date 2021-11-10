@@ -16,3 +16,4 @@
 * Joe Schoen - [Midterm Project](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
 * Johnlouis Dahhan - [Midterm Project](https://jdahhan.github.io/midterm)
 * [Roger Argueta](https://roga569.github.io/midterm/index.html)
+* Natalie Ching - [Midterm Project](https://nataliekching.github.io/midterm.html)
