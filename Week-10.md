@@ -26,4 +26,4 @@
 * Elizabeth Mendoza - [Midterm](https://elizabeth-12324.github.io/Midterm/index.html)
 * Winsey Wu - [Midterm](https://winseywu.github.io/midterm/index.html)
 * Joy Zhu - [Midterm](https://joyzhu219.github.io/joy.github.io/week09/index.html)
-* Xinran Shen - [Midterm] (https://xinranshen.github.io/metrostory-main/)
+* Xinran Shen - [Midterm](https://xinranshen.github.io/metrostory-main/)
