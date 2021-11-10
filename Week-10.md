@@ -22,3 +22,4 @@
 * Sui Li Chan - [Midterm](https://suilichan.github.io/week10/about.html)
 * Anna Vandehey - [Midterm](https://annavandehey.github.io/animation/mainpage.html)
 * Dayana Alejandro - [Midterm](https://dayana20.github.io/web_midterm/)
+* Enoch Jo - [Midterm](https://ewj224.github.io/week10/index.html)
