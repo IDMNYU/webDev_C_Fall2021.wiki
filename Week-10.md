@@ -25,3 +25,4 @@
 * Enoch Jo - [Midterm](https://ewj224.github.io/week10/index.html)
 * Elizabeth Mendoza - [Midterm](https://elizabeth-12324.github.io/Midterm/index.html)
 * Winsey Wu - [Midterm](https://winseywu.github.io/midterm/index.html)
+* Joy Zhu - [Midterm](https://joyzhu219.github.io/joy.github.io/week09/index.html)
