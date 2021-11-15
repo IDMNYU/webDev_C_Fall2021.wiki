@@ -1,3 +1,18 @@
 ##### Class 20 - Monday November 15
-* 
+* Finish up midterm pro0jects
+* Intro to the DOM + native JavaScript
+
+##### Assignment for Wednesday
+* The [BUTTON](https://vimeo.com/126720159) pair project - in class programming exercise!
+  * Read - [W3 consortium on the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
+  * Read = [applying CSS style via JS](https://javascript.plainenglish.io/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de)
+  * Read - [MDN on Style object](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/style)
+#### Assignment for Monday
+* McLuhan reading response site
+* Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
+  * There will be a reading response / programming homework related to the reading due TBD
+  * Optional Reading - [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf) - Marshall McLuhan, 1964
+
+
+##### Pairs
 ##### Class 21 - Wednesday November 17
