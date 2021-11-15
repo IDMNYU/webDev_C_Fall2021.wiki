@@ -17,7 +17,7 @@
 ##### Pairs
 * Enoch, Johnlouis, Sui Li
 * Anna + Natalie
-* Coulson Joe
+* Coulson + Joe
 * Elizabeth + Madison
 * Nick + Roger
 * Joy + Xinran
