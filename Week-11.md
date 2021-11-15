@@ -15,4 +15,11 @@
 
 
 ##### Pairs
+* Enoch, Johnlouis, Sui Li
+* Anna + Natalie
+* Coulson Joe
+* Elizabeth + Madison
+* Nick + Roger
+* Joy + Xinran
+* Dayana + Winsey
 ##### Class 21 - Wednesday November 17
