@@ -31,4 +31,3 @@
 * Nicholas Kim - [Midterm](https://njk326.github.io/webdev/week10/midterm.html)
 * Madison Shimbo - [Midterm](https://codenamemadison.github.io/midterm/index.html)
 
-['Doan,Stephan', 'Dahhan,Johnlouis', 'Shimbo,Madison', 'Chan,Sui Li']
