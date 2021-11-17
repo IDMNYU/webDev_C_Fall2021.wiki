@@ -18,7 +18,7 @@
 * Elizabeth + Madison
 * Nick + Roger
 * Joy + Xinran
-* Dayana + Winsey[BUTTON](https://dayana20.github.io/partner_project/index.html)
+* Dayana + Winsey [BUTTON](https://dayana20.github.io/partner_project/index.html)
 * Stephen + Stephan
 * Sui Li
 
