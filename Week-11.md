@@ -12,13 +12,15 @@
 ##### Class 21 - Wednesday November 17
 * code studio - pair programming button assignment
 ##### Pairs
-* Enoch, Johnlouis, Sui Li
+* Enoch, Johnlouis, 
 * Anna + Natalie
 * Coulson + Joe
 * Elizabeth + Madison
 * Nick + Roger
 * Joy + Xinran
 * Dayana + Winsey
+* Stephen + Stephan
+* Sui Li
 
 #### Assignment for Monday
 * Using native javascript create a McLuhan reading response site. Post before next class and come on monday prepared to disucss your thoughts on the reading
