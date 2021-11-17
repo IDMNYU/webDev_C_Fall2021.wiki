@@ -11,7 +11,7 @@
 
 ##### Class 21 - Wednesday November 17
 * code studio - pair programming button assignment
-##### Pairs
+###### Button Assignments:
 * Enoch, Johnlouis, 
 * Anna + Natalie
 * Coulson + Joe
