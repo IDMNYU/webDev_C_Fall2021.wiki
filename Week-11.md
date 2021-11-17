@@ -17,7 +17,7 @@
 * Coulson + Joe [Button](https://yizhuo-liang.github.io/web-dev/week11/)
 * Elizabeth + Madison [BUTTON WEBSITE](https://codenamemadison.github.io/button_assignment/)
 * [Nick + Roger](https://roga569.github.io/week11/index.html)
-* Joy + Xinran
+* Joy + Xinran (https://xinranshen.github.io/xinran.github.io/week10.html)
 * Dayana + Winsey [BUTTON](https://dayana20.github.io/partner_project/index.html)
 * Stephen + Stephan
 * Sui Li
