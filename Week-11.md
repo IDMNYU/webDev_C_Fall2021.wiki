@@ -25,5 +25,4 @@
 #### Assignment for Monday
 * Using native javascript create a McLuhan reading response site. Post before next class and come on monday prepared to disucss your thoughts on the reading
 * Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
-  * There will be a reading response / programming homework related to the reading due TBD
   * Optional Reading - [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf) - Marshall McLuhan, 1964
