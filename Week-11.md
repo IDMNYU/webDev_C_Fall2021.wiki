@@ -13,7 +13,7 @@
 * code studio - pair programming button assignment
 ###### Button Assignments:
 * Enoch, Johnlouis [BUTTON](https://jdahhan.github.io/week11/index.html)
-* Anna + Natalie [BUTTON](https://annavandehey.github.io/week11/thebutton.html)
+* Anna + Natalie 
 * Coulson + Joe [Button](https://yizhuo-liang.github.io/web-dev/week11/)
 * Elizabeth + Madison [BUTTON WEBSITE](https://codenamemadison.github.io/button_assignment/)
 * [Nick + Roger](https://roga569.github.io/week11/index.html)
