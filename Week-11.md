@@ -7,13 +7,10 @@
   * Read - [W3 consortium on the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
   * Read = [applying CSS style via JS](https://javascript.plainenglish.io/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de)
   * Read - [MDN on Style object](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/style)
-#### Assignment for Monday
-* McLuhan reading response site
-* Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
-  * There will be a reading response / programming homework related to the reading due TBD
-  * Optional Reading - [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf) - Marshall McLuhan, 1964
 
 
+##### Class 21 - Wednesday November 17
+* code studio - pair programming button assignment
 ##### Pairs
 * Enoch, Johnlouis, Sui Li
 * Anna + Natalie
@@ -22,4 +19,9 @@
 * Nick + Roger
 * Joy + Xinran
 * Dayana + Winsey
-##### Class 21 - Wednesday November 17
+
+#### Assignment for Monday
+* Using native javascript create a McLuhan reading response site. Post before next class and come on monday prepared to disucss your thoughts on the reading
+* Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
+  * There will be a reading response / programming homework related to the reading due TBD
+  * Optional Reading - [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf) - Marshall McLuhan, 1964
