@@ -28,3 +28,7 @@
   * Optional Reading - [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf) - Marshall McLuhan, 1964
 
 ##### McLuhan + Fiore response sites:
+
+
+##### Student Work:
+Joe Schoen - [Homework](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/)
