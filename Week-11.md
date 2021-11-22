@@ -35,3 +35,4 @@
 * [Johnlouis Dahhan](https://jdahhan.github.io/week12/index.html)
 * Enoch Jo - [Homework](https://ewj224.github.io/week11/index.html)
 * Elizabeth - [Homework](https://elizabeth-12324.github.io/Homeworks/The%20Medium%20is%20the%20Massage.html)
+* [Roger Argueta](https://roga569.github.io/week11/index.html)
