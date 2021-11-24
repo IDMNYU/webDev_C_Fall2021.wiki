@@ -43,3 +43,4 @@
 * Xinran Shen - [Homework](https://xinranshen.github.io/xinran.github.io/week11.html)
 * Joy Zhu - [Homework](https://joyzhu219.github.io/joy.github.io/week11/index.html)
 * Sui Li - [Homework](https://suilichan.github.io/week11/readingresponse.html)
+* stephen shadrach - [homework](https://stephencinema.github.io/assignments/assignment007/assignment007.html)
