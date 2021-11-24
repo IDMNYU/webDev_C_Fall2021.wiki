@@ -7,4 +7,4 @@
 * Intro to JS Libraries
 
 ##### Assignment for monday
-Experiment with a JS library that is new to you. Create a webpage of your choosing which you will explain to the class your findings. You will be the teachers on monday!
+Experiment [with a JS library that is new to you](https://github.com/IDMNYU/webDev_C_Fall2021/tree/main/week12). Create a webpage of your choosing which you will explain to the class your findings. You will be the teachers on monday!
