@@ -17,3 +17,4 @@ Experiment [with a JS library that is new to you](https://github.com/IDMNYU/webD
 * Stephen - [Homework](https://stephencinema.github.io/assignments/assignment008/assignment008.html)
 * [Roger](https://roga569.github.io/week12/index.html)
 * Xinran - [Homework](https://xinranshen.github.io/legaCofficialsite-main/)
+* Dayana - [Homework](https://dayana20.github.io/assignment6/index.html)
