@@ -15,3 +15,4 @@ Experiment [with a JS library that is new to you](https://github.com/IDMNYU/webD
 * Madison - [Homework](https://codenamemadison.github.io/week12/index.html)
 * Enoch - [Homework](https://ewj224.github.io/week12/index.html)
 * Stephen - [Homework](https://stephencinema.github.io/assignments/assignment008/assignment008.html)
+* [Roger](https://roga569.github.io/week12/index.html)
