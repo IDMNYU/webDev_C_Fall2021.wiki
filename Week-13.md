@@ -2,4 +2,4 @@
 * Js libraries jam!
 
 ##### Class 25 - Wednesday December 1
-* Final project presentations
+* Final project proposal presentations
