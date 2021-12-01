@@ -18,4 +18,4 @@
 * Xinran - [final proposal](https://docs.google.com/presentation/d/1JntFAAOt7Q6zIHqL8MqKyEJaQZJkWfyGtsoQ-bwqI1U/edit#slide=id.g10303885d55_0_0)
 * Anna - [final proposal](https://annavandehey.github.io)
 
-['Liang,Coulson', 'Wu,Winsey', 'Dahhan,Johnlouis', 'Shimbo,Madison', 'Shen,Xinran', 'Jo,Enoch', 'Josepho,Rachel', 'Vandehey,Anna']
+[' 'Shimbo,Madison', 'Shen,Xinran', 'Jo,Enoch', 'Josepho,Rachel', 'Vandehey,Anna']
