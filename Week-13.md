@@ -10,3 +10,4 @@
 * [Roger's Proposal](https://roga569.github.io/final/slides/slide1.html)
 * Coulson - [Proposal](https://yizhuo-liang.github.io/web-dev/react)
 * Madison - [Proposal](https://codenamemadison.github.io/final_proposal_presentation/index.html)
+* Winsey - [Proposal](https://winseywu.github.io/week13/index.html)
