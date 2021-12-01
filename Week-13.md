@@ -7,3 +7,4 @@
 * Final project proposal presentations
 * Joe Schoen - [Final Project Proposal](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/Final_Project_Proposal/Final_Project_Proposal_Slide_1)
 * [Johnlouis Dahhan](https://jdahhan.github.io/week14)
+* [Roger's Proposal](https://roga569.github.io/final/slides/slide1.html)
