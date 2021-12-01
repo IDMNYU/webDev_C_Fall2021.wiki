@@ -9,3 +9,4 @@
 * [Johnlouis Dahhan](https://jdahhan.github.io/week14)
 * [Roger's Proposal](https://roga569.github.io/final/slides/slide1.html)
 * Coulson - [Proposal](https://yizhuo-liang.github.io/web-dev/react)
+* Madison - [Proposa;](https://codenamemadison.github.io/final_proposal_presentation/index.html)
