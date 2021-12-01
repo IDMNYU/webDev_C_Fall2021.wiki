@@ -15,3 +15,4 @@
 * Stephen - [final proposal](https://stephencinema.github.io/assignments/finalProposal/finalProposal.html)
 * Joy - [Proposal](https://joyzhu219.github.io/joy.github.io/week13/index.html)
 * Dayana - [final proposal](https://dayana20.github.io/final_pres/index.html)
+* Xinran - [final proposal](https://docs.google.com/presentation/d/1JntFAAOt7Q6zIHqL8MqKyEJaQZJkWfyGtsoQ-bwqI1U/edit#slide=id.g10303885d55_0_0)
