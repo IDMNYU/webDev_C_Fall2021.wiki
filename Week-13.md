@@ -12,3 +12,4 @@
 * Madison - [Proposal](https://codenamemadison.github.io/final_proposal_presentation/index.html)
 * Winsey - [Proposal](https://winseywu.github.io/week13/index.html)
 * Elizabeth - [Final Proposal](https://elizabeth-12324.github.io/Homeworks/Final%20Presentation-Page1.html)
+* Stephen - [final proposal](https://stephencinema.github.io/assignments/finalProposal/finalProposal.html)
