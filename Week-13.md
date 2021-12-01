@@ -14,3 +14,4 @@
 * Elizabeth - [Final Proposal](https://elizabeth-12324.github.io/Homeworks/Final%20Presentation-Page1.html)
 * Stephen - [final proposal](https://stephencinema.github.io/assignments/finalProposal/finalProposal.html)
 * Joy - [Proposal](https://joyzhu219.github.io/joy.github.io/week13/index.html)
+* Dayana - [final proposal](https://dayana20.github.io/final_pres/index.html)
