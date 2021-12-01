@@ -16,3 +16,5 @@
 * Joy - [Proposal](https://joyzhu219.github.io/joy.github.io/week13/index.html)
 * Dayana - [final proposal](https://dayana20.github.io/final_pres/index.html)
 * Xinran - [final proposal](https://docs.google.com/presentation/d/1JntFAAOt7Q6zIHqL8MqKyEJaQZJkWfyGtsoQ-bwqI1U/edit#slide=id.g10303885d55_0_0)
+
+['Schoen,Joe', 'Kim,Nick', 'Ching,Natalie', 'Zhu,Joy', 'Alejandro,Dayana', 'Chan,Sui Li', 'Mendoza,Elizabeth', 'Doan,Stephan', 'Argueta,Roger', 'Shadrach,Stephen', 'Liang,Coulson', 'Wu,Winsey', 'Dahhan,Johnlouis', 'Shimbo,Madison', 'Shen,Xinran', 'Jo,Enoch', 'Josepho,Rachel', 'Vandehey,Anna']
