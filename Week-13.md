@@ -5,3 +5,4 @@
 
 ##### Class 25 - Wednesday December 1
 * Final project proposal presentations
+* Joe Schoen - [Final Project Proposal](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/Final_Project_Proposal/Final_Project_Proposal_Slide_1)
