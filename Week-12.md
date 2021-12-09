@@ -19,3 +19,4 @@ Experiment [with a JS library that is new to you](https://github.com/IDMNYU/webD
 * Xinran - [Homework](https://xinranshen.github.io/legaCofficialsite-main/)
 * Dayana - [Homework](https://dayana20.github.io/assignment6/index.html)
 * Joy - [Homework](https://joyzhu219.github.io/joy.github.io/week12/index.html)
+* Natalie - [Homework](https://nataliekching.github.io/js_library.html#)
