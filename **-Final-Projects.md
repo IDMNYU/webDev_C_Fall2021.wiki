@@ -10,7 +10,7 @@ Please post a link by yr name below
 * Nick
 * Coulson
 * Elizabeth
-* Joe
+* Joe - [Final Project](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/Final_Project/Joe_Schoen_Final_Project.html)
 * Stephen
 * Xinran
 * Madiso
