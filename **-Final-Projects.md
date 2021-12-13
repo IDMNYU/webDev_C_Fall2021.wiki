@@ -1,5 +1,5 @@
 Please post a link by yr name below
-* Dayana - [project title]()
+* Dayana - [Trip To Ecuador](https://dayana20.github.io/TTE/)
 * Roger- [The Cookie Project](https://roga569.github.io/final/)
 * Sui Li
 * Natalie
