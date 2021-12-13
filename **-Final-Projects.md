@@ -15,5 +15,5 @@ Please post a link by yr name below
 * Xinran - [final](https://xinranshen.github.io/legaCofficialsite-main/)
 * Madison
 * Anna - [Fowl Date](https://annavandehey.github.io/final/home.html)
-* Winsey
+* Winsey - [Final Project](https://winseywu.github.io/final1/index.html)
 * Joy - [Big Brother Is Watching](https://joyzhu219.github.io/joy.github.io/week14/index.html)
