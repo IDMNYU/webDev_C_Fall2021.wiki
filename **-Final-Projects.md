@@ -1,7 +1,7 @@
 Please post a link by yr name below
 * Dayana - [Trip To Ecuador](https://dayana20.github.io/TTE/)
 * Roger- [The Cookie Project](https://roga569.github.io/final/)
-* Sui Li
+* Sui Li - [Meal Generator](https://suilichan.github.io/finalweek/index.html)
 * Natalie
 * Johnlouis - [MELEE ARCHIVE](https://jdahhan.github.io/week15)
 * Stephan
