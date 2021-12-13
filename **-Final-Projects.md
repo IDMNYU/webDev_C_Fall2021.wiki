@@ -16,4 +16,4 @@ Please post a link by yr name below
 * Madiso
 * Anna
 * Winsey
-* Joy - Big Brother Is Watching[https://joyzhu219.github.io/joy.github.io/week14/index.html]
+* Joy - [Big Brother Is Watching](https://joyzhu219.github.io/joy.github.io/week14/index.html)
