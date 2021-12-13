@@ -18,5 +18,6 @@
 * Xinran - [final proposal](https://docs.google.com/presentation/d/1JntFAAOt7Q6zIHqL8MqKyEJaQZJkWfyGtsoQ-bwqI1U/edit#slide=id.g10303885d55_0_0)
 * Anna - [final proposal](https://annavandehey.github.io)
 * Natalie - [Final Proposal](https://nataliekching.github.io/final_presentation.html)
+* Rachel - [Final Proposal](https://docs.google.com/presentation/d/1yKN-sErmueuCiwQ7AT1nkJKuRDewCCEi_le9nGeNUDI/edit?usp=sharing)
 
 [' 'Shimbo,Madison', 'Shen,Xinran', 'Jo,Enoch', 'Josepho,Rachel', 'Vandehey,Anna']
