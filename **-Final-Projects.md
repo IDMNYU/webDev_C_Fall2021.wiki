@@ -12,8 +12,8 @@ Please post a link by yr name below
 * Elizabeth
 * Joe - [Final Project](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/Final_Project/Joe_Schoen_Final_Project.html)
 * Stephen
-* Xinran
-* Madiso
+* Xinran - [final](https://xinranshen.github.io/legaCofficialsite-main/)
+* Madison
 * Anna - [Fowl Date](https://annavandehey.github.io/final/home.html)
-* Winsey - [Final Project](https://winseywu.github.io/final1/index.html)
+* Winsey
 * Joy - [Big Brother Is Watching](https://joyzhu219.github.io/joy.github.io/week14/index.html)
