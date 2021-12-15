@@ -6,7 +6,7 @@ Please post a link by yr name below
 * Johnlouis - [MELEE ARCHIVE](https://jdahhan.github.io/week15)
 * Stephan
 * Enoch
-* Rachel [final](https://rj1375.github.io/portfolio/social.html)
+* Rachel's final [like these posts](https://rj1375.github.io/portfolio/social.html)
 * Nick
 * Coulson - [Coulittleson](https://yizhuo-liang.github.io/react-todo-app/)
 * Elizabeth
