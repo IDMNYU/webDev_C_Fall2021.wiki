@@ -13,7 +13,7 @@ Class participants
 * Natalie Ching 🥳 - [Homepage](https://nataliekching.github.io/)
 * Joy Zhu ✨ - [Homepage](https://joyzhu219.github.io/joy.github.io/)
 * Xinran Shen 😉 - [page](https://xinranshen.github.io/xinran.github.io/)
-* Enoch Jo 🎶 
+* Enoch Jo 🎶 - [website](https://ewj224.github.io/week12/index.html)
 * Johnlouis Dahhan 👨🏽‍💻 [page](https://jdahhan.github.io)
 * Coulson Liang 😅  - [Homepage](https://yizhuo-liang.github.io/)
 * [Rachel Josepho](https://rj1375.github.io/site.html) 👽
