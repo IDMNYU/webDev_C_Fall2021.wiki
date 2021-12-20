@@ -9,7 +9,7 @@ Please post a link by yr name below
 * Rachel's final [like these posts](https://rj1375.github.io/portfolio/social.html)
 * Nick
 * Coulson - [Coulittleson](https://yizhuo-liang.github.io/react-todo-app/)
-* Elizabeth - Elizabeth-12324.github.io/FinalProject/index.html
+* Elizabeth - [Crashed Fragments](Elizabeth-12324.github.io/FinalProject/index.html)
 * Joe - [Final Project](https://jvs8648.github.io/Joe_Schoen_Repo.github.io/Final_Project/Joe_Schoen_Final_Project.html)
 * Stephen
 * Xinran - [final](https://xinranshen.github.io/legaCofficialsite-main/)
