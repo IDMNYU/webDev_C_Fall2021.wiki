@@ -12,5 +12,3 @@ NET.ART Pairs:
 9. Nick + Sui - [Constant Dullaart](https://constantdullaart.com/)
 
 ##### [📂 net.art project prompt](https://github.com/IDMNYU/webDev_C_Fall2021/blob/main/week05/net_art.md)
-##### Class 11 - Wednesday October 13
-* Class cancelled :(
